@@ -18,7 +18,7 @@ export async function GET(request: Request) {
       path = await getCertificationGraph(id);
     } catch (e) {
       console.warn('Failed to fetch certification graph, falling back to basic path');
-      path = { id, title: 'Unknown Certification', skills: [], prerequisites: [] };
+      path = [{ id, title: 'Unknown Certification', skills: [], prerequisites: [] }];
     }
 
     try {
