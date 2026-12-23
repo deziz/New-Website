@@ -2,12 +2,19 @@
   "name": "learning-path-discovery-engine",
   "version": "0.1.0",
   "private": true,
+  "allowScripts": [
+    "sharp"
+  ],
   "scripts": {
     "dev": "vinext dev",
     "build": "vinext build",
     "start": "vinext start",
     "lint": "next lint",
-    "test": "vitest"
+    "test": "vitest",
+    "dev:vinext": "vite dev --port 3001",
+    "build:vinext": "vite build",
+    "start:vinext": "vite preview",
+    "deploy:vinext": "vinext-cloudflare deploy"
   },
   "dependencies": {
     "next": "^15.0.0",
@@ -16,13 +23,18 @@
     "vinext": "latest"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.2.3",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "@vitejs/plugin-react": "^6.4.0",
+    "@vitejs/plugin-rsc": "^0.5.41",
+    "cf": "^1.3.0",
     "eslint": "^8",
     "eslint-config-next": "15.0.0",
     "typescript": "^5",
-    "vitest": "^2.0.0",
-    "@vitejs/plugin-react": "^4.0.0"
-  }
+    "vite": "^8.0.0",
+    "vitest": "^2.0.0"
+  },
+  "type": "module"
 }
